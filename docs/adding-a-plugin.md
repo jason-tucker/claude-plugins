@@ -19,6 +19,8 @@
 5. Check the catalog: `claude plugin validate --strict .`
 6. Add a page under `docs/plugins/` and a row in the README table.
 
+Wiki pages live in `wiki/` and sync to the GitHub wiki when `main` changes.
+
 ## Small plugin in this repo
 
 A small modification can live in `plugins/<name>/` instead. Use a relative source:
