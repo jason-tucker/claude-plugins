@@ -2,6 +2,8 @@
 
 Records your account's rate-limit usage over time and graphs the current reset window against earlier ones, with a prediction of where it will end. It works for both the 5-hour and the 7-day window.
 
+usage-forecast is MIT licensed.
+
 Source and full details: [jason-tucker/usage-forecast](https://github.com/jason-tucker/usage-forecast).
 
 ## Install
