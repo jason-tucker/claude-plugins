@@ -18,6 +18,7 @@ Restart Claude Code after installing.
 | Plugin | What it does | Source |
 |---|---|---|
 | [usage-forecast](docs/plugins/usage-forecast.md) | Graphs your rate-limit usage per reset window and predicts where it will end. | [jason-tucker/usage-forecast](https://github.com/jason-tucker/usage-forecast) |
+| [work-levels](docs/plugins/work-levels.md) | `/work low`, `medium` and `high`: a task manager, independent reviewers, a persona panel and a capped fix loop. | [plugins/work-levels](plugins/work-levels) |
 
 ## Docs
 

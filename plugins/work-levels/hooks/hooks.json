@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -Command \"if ([Environment]::GetEnvironmentVariable('CLAUDE_PLUGIN_ROOT')) { Get-Content -Raw -LiteralPath (Join-Path ([Environment]::GetEnvironmentVariable('CLAUDE_PLUGIN_ROOT')) 'snippets\\claude-md-snippet.md') }\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
