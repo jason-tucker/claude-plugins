@@ -1,0 +1,7 @@
+{
+  "name": "work-levels",
+  "description": "Work at three levels (/work low, medium, high) with a task manager, independent reviewers, an advisory persona panel and a capped fix loop.",
+  "version": "0.1.0",
+  "author": { "name": "jason-tucker" },
+  "keywords": ["workflow", "agents", "review"]
+}
